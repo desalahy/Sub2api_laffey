@@ -42,3 +42,31 @@ exceptions:
     mitigation: "No zero-size custom generators in codebase; upgrade when nanoid releases fix"
     expires_on: "2026-10-13"
     owner: "security@your-domain"
+  - package: dompurify
+    advisory: "GHSA-hrxw-jjj6-2g2j"
+    severity: high
+    reason: "SAFE_FOR_TEMPLATES is not enabled; sanitize.ts only uses the svg profile"
+    mitigation: "Do not enable SAFE_FOR_TEMPLATES; bump dompurify to >=3.5.0 on the next dependency sync"
+    expires_on: "2027-03-05"
+    owner: "security@your-domain"
+  - package: vue-i18n
+    advisory: "GHSA-9qc3-h48f-7h96"
+    severity: high
+    reason: "sanitizeTranslatedHtml is not called; the bypass is limited to that sanitizer"
+    mitigation: "Keep translations out of sanitizeTranslatedHtml; bump vue-i18n to >=11.4.19 on the next dependency sync"
+    expires_on: "2027-03-05"
+    owner: "security@your-domain"
+  - package: "@intlify/shared"
+    advisory: "GHSA-9qc3-h48f-7h96"
+    severity: high
+    reason: "sanitizeTranslatedHtml is not called; the bypass is limited to that sanitizer"
+    mitigation: "Bump @intlify/shared to >=11.4.19 on the next dependency sync"
+    expires_on: "2027-03-05"
+    owner: "security@your-domain"
+  - package: "@intlify/core-base"
+    advisory: "GHSA-9qc3-h48f-7h96"
+    severity: high
+    reason: "sanitizeTranslatedHtml is not called; the bypass is limited to that sanitizer"
+    mitigation: "Bump @intlify/core-base to >=11.4.19 on the next dependency sync"
+    expires_on: "2027-03-05"
+    owner: "security@your-domain"

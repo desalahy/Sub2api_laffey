@@ -75,6 +75,7 @@
     "tools/start-frontend-preview.ps1",
     "frontend/src/views/admin/__tests__/GroupsView.columnSettings.spec.ts",
     "frontend/src/views/admin/__tests__/GroupsView.duplicate.spec.ts",
+    ".github/audit-exceptions.yml",
     "backend/internal/handler/gateway_handler.go"
   ],
   "brand": {
@@ -657,6 +658,12 @@
       "path": "frontend/src/views/admin/__tests__/GroupsView.duplicate.spec.ts",
       "find": "      getAll: vi.fn(),\n",
       "replace": "      getAll: vi.fn(),\n      getLiveCapability: vi.fn(() => Promise.resolve({ supported: false })),\n",
+      "expected_count": 1
+    },
+    {
+      "path": ".github/audit-exceptions.yml",
+      "find": "  - package: nanoid\n    advisory: \"GHSA-2v37-7h3g-55p8\"\n    severity: high\n    reason: \"Custom generator with size=0 not used; all nanoid calls use default size or positive values\"\n    mitigation: \"No zero-size custom generators in codebase; upgrade when nanoid releases fix\"\n    expires_on: \"2026-10-13\"\n    owner: \"security@your-domain\"",
+      "replace": "  - package: nanoid\n    advisory: \"GHSA-2v37-7h3g-55p8\"\n    severity: high\n    reason: \"Custom generator with size=0 not used; all nanoid calls use default size or positive values\"\n    mitigation: \"No zero-size custom generators in codebase; upgrade when nanoid releases fix\"\n    expires_on: \"2026-10-13\"\n    owner: \"security@your-domain\"\n  - package: dompurify\n    advisory: \"GHSA-hrxw-jjj6-2g2j\"\n    severity: high\n    reason: \"SAFE_FOR_TEMPLATES is not enabled; sanitize.ts only uses the svg profile\"\n    mitigation: \"Do not enable SAFE_FOR_TEMPLATES; bump dompurify to >=3.5.0 on the next dependency sync\"\n    expires_on: \"2027-03-05\"\n    owner: \"security@your-domain\"\n  - package: vue-i18n\n    advisory: \"GHSA-9qc3-h48f-7h96\"\n    severity: high\n    reason: \"sanitizeTranslatedHtml is not called; the bypass is limited to that sanitizer\"\n    mitigation: \"Keep translations out of sanitizeTranslatedHtml; bump vue-i18n to >=11.4.19 on the next dependency sync\"\n    expires_on: \"2027-03-05\"\n    owner: \"security@your-domain\"\n  - package: \"@intlify/shared\"\n    advisory: \"GHSA-9qc3-h48f-7h96\"\n    severity: high\n    reason: \"sanitizeTranslatedHtml is not called; the bypass is limited to that sanitizer\"\n    mitigation: \"Bump @intlify/shared to >=11.4.19 on the next dependency sync\"\n    expires_on: \"2027-03-05\"\n    owner: \"security@your-domain\"\n  - package: \"@intlify/core-base\"\n    advisory: \"GHSA-9qc3-h48f-7h96\"\n    severity: high\n    reason: \"sanitizeTranslatedHtml is not called; the bypass is limited to that sanitizer\"\n    mitigation: \"Bump @intlify/core-base to >=11.4.19 on the next dependency sync\"\n    expires_on: \"2027-03-05\"\n    owner: \"security@your-domain\"",
       "expected_count": 1
     }
   ],
