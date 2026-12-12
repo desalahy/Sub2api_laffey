@@ -1,9 +1,9 @@
 # Laffey Upstream Sync Report
 
 - Upstream repository: `Wei-Shaw/sub2api`
-- Upstream tag: `v0.2.28`
-- Upstream commit: `aa5d53fe81509314f371d53e3b3aa6495ac88b00`
-- Base commit: `b76e427d2070d470a8d35a35c4488bec7dc0d5fb`
+- Upstream tag: `v0.2.29`
+- Upstream commit: `b0d97176144fddc6e860a011bb43e10397650165`
+- Base commit: `c1a861ae46df2bd41dce58cddaa5f3bed773ce14`
 - Allowlisted brand differences: `149`
 
 ## Brand Difference Paths
