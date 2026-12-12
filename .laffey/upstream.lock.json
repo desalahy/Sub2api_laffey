@@ -1,9 +1,9 @@
 {
-  "base_commit": "f0a6a6dbb3fcc38778c5741e793837f943d9a968",
+  "base_commit": "b76e427d2070d470a8d35a35c4488bec7dc0d5fb",
   "schema_version": 1,
   "upstream": {
-    "commit": "4f41f253f4422753ce7ba16f7ad7ab5d0bdf05e5",
+    "commit": "aa5d53fe81509314f371d53e3b3aa6495ac88b00",
     "repository": "Wei-Shaw/sub2api",
-    "tag": "v0.2.27"
+    "tag": "v0.2.28"
   }
 }
